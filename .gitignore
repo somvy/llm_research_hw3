@@ -1,0 +1,7 @@
+__pycache__
+wandb/
+novel_ops_luffy_lora_*
+novel_ops_sft_lora_*
+novel_ops_impossible_*
+novel_ops_opsd_*
+outputs*
